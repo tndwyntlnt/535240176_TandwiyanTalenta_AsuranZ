@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Kesehatan</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header><nav class="navbar"><a href="index.html" class="logo">AsuranZ</a></nav></header>
+    <main class="container">
+        <h2>Formulir Pembelian Asuransi Kesehatan</h2>
+        <form id="purchaseKesehatanForm" class="purchase-form">
+            <div class="form-group">
+                <label for="tglLahir">Tanggal Lahir</label>
+                <input type="date" id="tglLahir" required>
+            </div>
+            <div class="form-group">
+                <label>Merokok?</label>
+                <select id="merokok" required>
+                    <option value="0">Tidak</option>
+                    <option value="1">Ya</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Punya Riwayat Hipertensi?</label>
+                <select id="hipertensi" required>
+                    <option value="0">Tidak</option>
+                    <option value="1">Ya</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Punya Riwayat Diabetes?</label>
+                <select id="diabetes" required>
+                    <option value="0">Tidak</option>
+                    <option value="1">Ya</option>
+                </select>
+            </div>
+            <div class="premium-result" id="hargaPremiKesehatan"></div>
+            <a href="checkout.html" class="btn btn-primary">Checkout</a>
+        </form>
+    </main>
+    <footer><p>&copy; 2025 AsuranZ. All Rights Reserved.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

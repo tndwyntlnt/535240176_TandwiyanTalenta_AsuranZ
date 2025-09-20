@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Signup</h1>
+        <form id="signupForm"> 
+            <div>
+                <input required type="text" name="nama" id="fullName" placeholder="Nama Lengkap">
+            </div>
+            <div>
+                <input required type="email" name="email" id="email" placeholder="Email">
+            </div>
+            <div>
+                <input required type="text" name="phone" id="phone" placeholder="No. Handphone">
+            </div>
+            <div>
+                <input required type="password" name="sandi" id="password" placeholder="Kata Sandi">
+            </div>
+            <div>
+                <input required type="password" name="konfirmasisandi" id="confirmPassword" placeholder="Konfirmasi Kata Sandi">
+            </div>
+            <div id="signupMessage" class="message"></div>
+            <button type="submit">Signup</button>
+        </form>
+        <p>Sudah punya akun? <a href="login.html">Login</a></p>
+        <p class="auth-switch"><a href="index.html">Kembali ke Home</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
